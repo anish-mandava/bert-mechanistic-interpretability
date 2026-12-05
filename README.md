@@ -288,6 +288,22 @@ A 13-page independent research manuscript documenting the theoretical background
 - Zhang and Nanda (2024). Towards Best Practices of Activation Patching in Language Models: Metrics and Methods.
 - Heimersheim and Nanda (2024). How to Use and Interpret Activation Patching in Language Models.
 
+## Installation and Reproducibility
+
+Clone the repository:
+
+git clone https://github.com/anish-mandava/bert-mechanistic-interpretability.git
+
+Install the required Python dependencies:
+
+pip install -r requirements.txt
+
+Launch Jupyter Notebook:
+
+jupyter notebook
+
+Run the experimental notebooks in numerical order.
+
 ## Author
 
 **Anish Mandava**
