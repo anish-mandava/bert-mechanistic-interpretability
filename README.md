@@ -2,7 +2,6 @@
 ### Investigating Contextual Word-Sense Representations in BERT-Tiny
 
 **Author:** Anish Mandava  
-**Affiliation:** University of California, Davis  
 **Research Area:** Mechanistic Interpretability, Deep Learning, Natural Language Processing  
 **Status:** Independent Research | Working Paper
 
