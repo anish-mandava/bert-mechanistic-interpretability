@@ -5,6 +5,8 @@
 **Research Area:** Mechanistic Interpretability, Deep Learning, Natural Language Processing  
 **Status:** Independent Research | Working Paper
 
+[Read the Full Research Manuscript](manuscript.pdf)
+
 ## Overview
 
 This research investigates how pretrained transformer models encode contextual word meaning and how interventions on individual attention heads affect the accessibility of semantic information.
@@ -249,7 +251,7 @@ However, the results do not establish exclusive semantic specialization of indiv
 
 A 13-page independent research manuscript documenting the theoretical background, experimental methodology, quantitative results, statistical analysis, limitations, and future research directions.
 
-[Read the Full Research Manuscript](manuscript.pdf)
+
 
 **Publication Status:** Working paper; not yet peer-reviewed.
 
